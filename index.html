@@ -3,440 +3,566 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Yiğit Ali Mercan | Backend Geliştirici</title>
-  <meta name="description" content="Yiğit Ali Mercan - C#, ASP.NET Core ve SQL odaklı Backend Geliştirici Portfolyosu">
+  <title>Yiğit Ali Mercan | Backend Developer &amp; Computer Programming Student</title>
+  <meta name="description" content="Yiğit Ali Mercan - Backend Developer &amp; Computer Programming Student. C#, ASP.NET Core, Python, Django ve SQL projeleri.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Ana içeriğe atla</a>
 
-  <!-- Üst Navigasyon Menüsü -->
-  <header class="navbar-wrapper">
-    <nav class="navbar container">
-      <a href="#" class="brand">
-        <span class="brand-badge">YM</span>
-        <span class="brand-name">Yiğit Ali <span class="text-accent">Mercan</span></span>
+  <!-- Top App Bar -->
+  <header class="top-app-bar" id="top-app-bar">
+    <div class="container top-app-bar__inner">
+      <a href="#hero" class="brand" aria-label="Yiğit Ali Mercan Ana Sayfa">
+        <span class="brand__monogram" aria-hidden="true">YM</span>
+        <span class="brand__title">Yiğit Ali Mercan</span>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#about">Hakkımda</a></li>
-        <li><a href="#skills">Uzmanlıklar</a></li>
-        <li><a href="#projects">Projeler</a></li>
-        <li><a href="#contact">İletişim</a></li>
-      </ul>
+      <nav class="primary-nav" aria-label="Ana navigasyon">
+        <ul class="primary-nav__list">
+          <li><a href="#hero" class="nav-link">Hakkımda</a></li>
+          <li><a href="#skills" class="nav-link">Yetkinlikler</a></li>
+          <li><a href="#projects" class="nav-link">Projeler</a></li>
+          <li><a href="#experience" class="nav-link">Eğitim &amp; Deneyim</a></li>
+        </ul>
+      </nav>
 
-      <div class="nav-actions">
-        <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="GitHub">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
-            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+      <div class="top-app-bar__actions">
+        <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="GitHub Profili">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
           </svg>
         </a>
-        <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="social-icon-btn" title="LinkedIn">
-          <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
-            <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708C16 15.487 15.474 16 14.825 16H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+        <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="icon-btn" aria-label="LinkedIn Profili">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
           </svg>
         </a>
-        <a href="mailto:mercanyigit4@gmail.com" class="btn btn-sm btn-primary">
-          <span>İletişime Geç</span>
+        <a href="mailto:mercanyigit4@gmail.com" class="md-btn md-btn--filled md-btn--sm">
+          <span>İletişim</span>
         </a>
+        <button type="button" class="icon-btn mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Menüyü aç/kapat" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
       </div>
-    </nav>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Mobil navigasyon">
+        <ul class="mobile-drawer__list">
+          <li><a href="#hero" class="mobile-nav-link">Hakkımda</a></li>
+          <li><a href="#skills" class="mobile-nav-link">Yetkinlikler</a></li>
+          <li><a href="#projects" class="mobile-nav-link">Projeler</a></li>
+          <li><a href="#experience" class="mobile-nav-link">Eğitim &amp; Deneyim</a></li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- HERO BÖLÜMÜ -->
-    <section class="hero-section" id="about">
-      <div class="container hero-container">
-        
-        <div class="hero-text-col">
-          <div class="status-pill animate-fade">
-            <span class="status-dot"></span>
-            <span>Yeni Proje & İş Birliklerine Açık</span>
+  <main id="main-content">
+    <!-- 1. Hero Section -->
+    <section class="section hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="assist-badge">
+            <span class="assist-badge__dot" aria-hidden="true"></span>
+            <span>Açık Kaynak &amp; Backend Geliştirme</span>
           </div>
 
-          <h1 class="hero-headline animate-fade delay-1">
-            Merhaba, ben <br>
-            <span class="gradient-text">Yiğit Ali Mercan</span>.
-          </h1>
+          <h1 class="hero__title">Yiğit Ali Mercan</h1>
+          <p class="hero__subtitle">Backend Developer &amp; Computer Programming Student</p>
 
-          <p class="hero-role animate-fade delay-2">
-            <span class="role-badge">Backend Geliştirici</span>
-            <span class="role-desc">Yazılım Mühendisliği / Bilgisayar Programcılığı Öğrencisi</span>
+          <p class="hero__summary">
+            Manisa Celal Bayar Üniversitesi Bilgisayar Programcılığı öğrencisiyim. C#, ASP.NET Core, Python, Django ve ilişkisel veritabanları (MSSQL, MySQL) üzerine pratik projeler geliştiriyor; veri yapıları, yazılım mimarisi ve Linux sunucu yönetimi alanlarında kendimi sürekli ilerletiyorum.
           </p>
 
-          <p class="hero-bio animate-fade delay-3">
-            C#, ASP.NET Core ve SQL Server ekosisteminde uzmanlaşan, güvenli ve ölçeklenebilir 
-            mimari çözümler üreten backend geliştiriciyim. Temiz veritabanı modellemesinden sağlam 
-            servis mantığına kadar modern kurumsal standartlarda kodlama yapıyorum.
-          </p>
-
-          <div class="hero-cta-group animate-fade delay-4">
-            <a href="#projects" class="btn btn-primary">
-              <span>Projelerimi İncele</span>
-              <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3" />
+          <div class="hero__actions">
+            <a href="#projects" class="md-btn md-btn--filled">
+              <span>Projeleri İncele</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
               </svg>
             </a>
-            <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
-                <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+            <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer" class="md-btn md-btn--outlined">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/>
               </svg>
               <span>GitHub</span>
             </a>
-            <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
-              <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
-                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708C16 15.487 15.474 16 14.825 16H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+            <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="md-btn md-btn--outlined">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
               </svg>
               <span>LinkedIn</span>
             </a>
           </div>
         </div>
 
-        <div class="hero-image-col animate-fade delay-2">
-          <div class="photo-card-wrapper">
-            <!-- Arka plan geometrisi & ızgara deseni -->
-            <div class="photo-backdrop"></div>
-            <div class="photo-dots"></div>
-
-            <div class="photo-frame">
-              <img src="profile.jpg" alt="Yiğit Ali Mercan Profil Fotoğrafı">
+        <aside class="hero__profile" aria-label="Profil Kartı">
+          <div class="profile-card">
+            <div class="profile-card__media">
+              <img src="profile.jpg" alt="Yiğit Ali Mercan portre fotoğrafı" width="320" height="360">
             </div>
-
-            <!-- Yüzen Rozetler (Tasarım örneğindeki gibi dinamik dokunuş) -->
-            <div class="floating-badge badge-top-right">
-              <span class="floating-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
-                </svg>
-              </span>
+            <div class="profile-card__meta">
               <div>
-                <strong>C# / .NET Core</strong>
-                <small>Modern Backend</small>
+                <p class="profile-card__name">Yiğit Ali Mercan</p>
+                <p class="profile-card__handle">@Electusys</p>
               </div>
-            </div>
-
-            <div class="floating-badge badge-bottom-left">
-              <span class="floating-icon">
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
-                </svg>
-              </span>
-              <div>
-                <strong>SQL Server & MySQL</strong>
-                <small>Güçlü Veritabanı</small>
-              </div>
+              <span class="md-chip md-chip--tonal">Manisa / Yalova</span>
             </div>
           </div>
-        </div>
-
+        </aside>
       </div>
     </section>
 
-    <!-- UZMANLIK ALANLARI / SKILLS (Tasarım Örneğindeki Tarz) -->
+    <!-- 2. Tech Stack & Yetkinlikler -->
     <section class="section" id="skills">
       <div class="container">
-        
-        <div class="section-header">
-          <span class="section-tag">YETENEKLER & UZMANLIKLAR</span>
-          <h2 class="section-title">Teknik <span class="gradient-text">Uzmanlık Alanlarım</span></h2>
-          <p class="section-desc">
-            Modern backend mimarisinde güvenilir, ölçeklenebilir ve sürdürülebilir sistemler inşa etmek için kullandığım temel disiplinler.
+        <header class="section__header">
+          <p class="section__eyebrow">TECH STACK &amp; YETKİNLİKLER</p>
+          <h2 class="section__title">Teknoloji Yığını</h2>
+          <p class="section__desc">
+            Backend servisleri, veri analitiği ve sistem yönetimi süreçlerinde aktif olarak kullandığım diller, çatılar ve altyapı araçları.
           </p>
+        </header>
+
+        <div class="skills-grid">
+          <article class="surface-card skill-group">
+            <div class="skill-group__header">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-group__title">Backend &amp; Languages</h3>
+                <p class="skill-group__subtitle">Sunucu taraflı geliştirme ve ilişkisel veritabanları</p>
+              </div>
+            </div>
+            <div class="chip-group" role="list" aria-label="Backend ve Programlama Dilleri">
+              <span class="md-chip md-chip--assist" role="listitem">C#</span>
+              <span class="md-chip md-chip--assist" role="listitem">ASP.NET Core</span>
+              <span class="md-chip md-chip--assist" role="listitem">Python</span>
+              <span class="md-chip md-chip--assist" role="listitem">Django</span>
+              <span class="md-chip md-chip--assist" role="listitem">SQL / MSSQL / MySQL</span>
+              <span class="md-chip md-chip--assist" role="listitem">Java</span>
+              <span class="md-chip md-chip--assist" role="listitem">PHP</span>
+            </div>
+          </article>
+
+          <article class="surface-card skill-group">
+            <div class="skill-group__header">
+              <span class="icon-badge" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                  <line x1="8" y1="21" x2="16" y2="21"></line>
+                  <line x1="12" y1="17" x2="12" y2="21"></line>
+                </svg>
+              </span>
+              <div>
+                <h3 class="skill-group__title">Tools &amp; Infra</h3>
+                <p class="skill-group__subtitle">Versiyon kontrol, sunucu ortamları ve ağ temelleri</p>
+              </div>
+            </div>
+            <div class="chip-group" role="list" aria-label="Araçlar ve Altyapı">
+              <span class="md-chip md-chip--assist" role="listitem">Git</span>
+              <span class="md-chip md-chip--assist" role="listitem">Linux / Ubuntu Server</span>
+              <span class="md-chip md-chip--assist" role="listitem">Cisco Networking</span>
+            </div>
+          </article>
         </div>
-
-        <div class="expertise-grid">
-          
-          <div class="expertise-card">
-            <div class="expertise-icon icon-blue">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-              </svg>
-            </div>
-            <h3>Backend & Servis Geliştirme</h3>
-            <p>
-              C# ve ASP.NET Core teknolojileriyle sağlam kurumsal iş mantığı, katmanlı mimariler ve yüksek verimlilik odaklı servis yapıları tasarlıyorum.
-            </p>
-            <div class="card-keywords">
-              <span>C#</span>
-              <span>ASP.NET Core</span>
-              <span>OOP</span>
-            </div>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon icon-purple">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4" />
-              </svg>
-            </div>
-            <h3>Veritabanı Yönetimi & Modelleme</h3>
-            <p>
-              İlişkisel veritabanı tasarımı, normalize edilmiş tablolar, SQL optimizasyonu ve veri bütünlüğünü koruyan sağlam şemalar kuruyorum.
-            </p>
-            <div class="card-keywords">
-              <span>SQL Server</span>
-              <span>MySQL</span>
-              <span>Veri Modelleme</span>
-            </div>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon icon-emerald">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10" />
-              </svg>
-            </div>
-            <h3>Sistem Tasarımı & Dağıtım</h3>
-            <p>
-              Uygulamaların Linux (Ubuntu) sunucularında barındırılması, Git ile versiyon denetimi ve sürdürülebilir sistem mimarisi kurulumu.
-            </p>
-            <div class="card-keywords">
-              <span>Git & GitHub</span>
-              <span>Ubuntu Linux</span>
-              <span>Sistem Tasarımı</span>
-            </div>
-          </div>
-
-          <div class="expertise-card">
-            <div class="expertise-icon icon-amber">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-              </svg>
-            </div>
-            <h3>Veri Güvenliği & Temiz Kod</h3>
-            <p>
-              Backend güvenliği, yetkilendirme mantığı, algoritmik verimlilik ve SOLID prensiplerine uygun, okunabilir kod standartları.
-            </p>
-            <div class="card-keywords">
-              <span>Veri Güvenliği</span>
-              <span>Clean Code</span>
-              <span>Python</span>
-            </div>
-          </div>
-
-        </div>
-
-        <!-- Yetenek Etiketleri Rozet Alanı -->
-        <div class="tech-stack-wrapper">
-          <h4 class="tech-stack-title">Kullandığım Teknolojiler & Beceriler</h4>
-          <div class="skills-chips">
-            <span class="skill-chip">C#</span>
-            <span class="skill-chip">ASP.NET Core</span>
-            <span class="skill-chip">SQL</span>
-            <span class="skill-chip">Git</span>
-            <span class="skill-chip">Veritabanı Yönetimi</span>
-            <span class="skill-chip">Sistem Tasarımı</span>
-            <span class="skill-chip">MySQL</span>
-            <span class="skill-chip">Ubuntu Linux</span>
-            <span class="skill-chip">Python</span>
-            <span class="skill-chip">Pandas</span>
-          </div>
-        </div>
-
       </div>
     </section>
 
-    <!-- PROJELER BÖLÜMÜ -->
-    <section class="section alt-bg" id="projects">
+    <!-- 3. Öne Çıkan Projeler -->
+    <section class="section" id="projects">
       <div class="container">
-        
-        <div class="section-header">
-          <span class="section-tag">PORTFOLYO</span>
-          <h2 class="section-title">Geliştirdiğim <span class="gradient-text">Projeler</span></h2>
-          <p class="section-desc">
-            Pratik mühendislik çözümleri, backend servisleri ve otomasyon araçlarından öne çıkan çalışmalarım.
-          </p>
+        <header class="section__header section__header--split">
+          <div>
+            <p class="section__eyebrow">ÖNE ÇIKAN PROJELER</p>
+            <h2 class="section__title">Seçilmiş Çalışmalar</h2>
+            <p class="section__desc">
+              Backend, masaüstü veri yapıları ve yapay zeka destekli analiz araçları.
+            </p>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Proje kategorisi filtreleri">
+            <button type="button" class="filter-chip is-active" data-filter="all" aria-pressed="true">
+              <svg class="filter-chip__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>All</span>
+            </button>
+            <button type="button" class="filter-chip" data-filter="backend-web" aria-pressed="false">
+              <svg class="filter-chip__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Backend &amp; Web</span>
+            </button>
+            <button type="button" class="filter-chip" data-filter="desktop-algorithms" aria-pressed="false">
+              <svg class="filter-chip__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>Desktop &amp; Algorithms</span>
+            </button>
+            <button type="button" class="filter-chip" data-filter="ai-data" aria-pressed="false">
+              <svg class="filter-chip__check" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+              <span>AI &amp; Data</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. AcadGuard AI -->
+          <article class="surface-card project-card" data-categories="ai-data backend-web">
+            <div class="project-card__top">
+              <span class="project-card__category">AI &amp; Data</span>
+              <a href="https://github.com/Electusys/acadguard-ai" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="AcadGuard AI GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">AcadGuard AI</h3>
+            <p class="project-card__desc">
+              Akademik makalelerde yapay zeka kaynaklı metin üretimini, üslup tutarsızlıklarını (AI stylometry), görünmez Unicode filigranlarını tespit eden ve DergiPark benzerlik analizi sunan akademik özgünlük denetim platformu.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">Python</span>
+                <span class="md-chip md-chip--pill">Django</span>
+                <span class="md-chip md-chip--pill">NLP</span>
+                <span class="md-chip md-chip--pill">AI Detection</span>
+                <span class="md-chip md-chip--pill">Material Design</span>
+              </div>
+              <a href="https://github.com/Electusys/acadguard-ai" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 2. Spolify -->
+          <article class="surface-card project-card" data-categories="desktop-algorithms">
+            <div class="project-card__top">
+              <span class="project-card__category">Desktop &amp; Algorithms</span>
+              <a href="https://github.com/Electusys/MuzikCalmaListesi" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="Spolify GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">Spolify (Müzik Çalma Listesi Yöneticisi)</h3>
+            <p class="project-card__desc">
+              Veri yapıları prensipleriyle geliştirilmiş, özel Çift Yönlü Bağlı Liste (Doubly Linked List) mimarisi üzerine kurulu masaüstü müzik çalar ve çalma listesi uygulaması. Araya parça ekleme, pointer tabanlı sıralama değiştirme, yerel MP3 oynatma ve özel çizim (anti-aliased) Material Dark arayüz bileşenleri içerir.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">C#</span>
+                <span class="md-chip md-chip--pill">Windows Forms</span>
+                <span class="md-chip md-chip--pill">Data Structures</span>
+                <span class="md-chip md-chip--pill">Doubly Linked List</span>
+                <span class="md-chip md-chip--pill">Custom UI</span>
+              </div>
+              <a href="https://github.com/Electusys/MuzikCalmaListesi" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 3. Grade Analyzer -->
+          <article class="surface-card project-card" data-categories="ai-data desktop-algorithms">
+            <div class="project-card__top">
+              <span class="project-card__category">AI &amp; Data</span>
+              <a href="https://github.com/Electusys/GRADE-ANALYZER" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="Grade Analyzer GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">Grade Analyzer</h3>
+            <p class="project-card__desc">
+              Öğrenci kod ödevlerinin otomatik değerlendirilmesi, AST (Abstract Syntax Tree) tabanlı intihal/benzerlik tespiti ve içerik kümeleme rubrikleri ile analiz yapılmasını sağlayan akademik değerlendirme aracı.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">Python</span>
+                <span class="md-chip md-chip--pill">AST</span>
+                <span class="md-chip md-chip--pill">Code Analysis</span>
+                <span class="md-chip md-chip--pill">Streamlit</span>
+              </div>
+              <a href="https://github.com/Electusys/GRADE-ANALYZER" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 4. EcoPulse -->
+          <article class="surface-card project-card" data-categories="backend-web ai-data">
+            <div class="project-card__top">
+              <span class="project-card__category">Backend &amp; Web</span>
+              <a href="https://github.com/Electusys/EcoPulse" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="EcoPulse GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">EcoPulse</h3>
+            <p class="project-card__desc">
+              Çevresel sürdürülebilirlik verilerini ve enerji tüketimini takip etmek için tasarlanan izleme ve analiz sistemi. Tüketim metriklerini ilişkisel veritabanında kayıt altına alarak verimlilik analitiği sunar.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">C#</span>
+                <span class="md-chip md-chip--pill">ASP.NET Core</span>
+                <span class="md-chip md-chip--pill">SQL</span>
+                <span class="md-chip md-chip--pill">Data Analytics</span>
+              </div>
+              <a href="https://github.com/Electusys/EcoPulse" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 5. Apartman Yönetim Sistemi -->
+          <article class="surface-card project-card" data-categories="backend-web">
+            <div class="project-card__top">
+              <span class="project-card__category">Backend &amp; Web</span>
+              <a href="https://github.com/Electusys/apartman-yonetim-paneli" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="Apartman Yönetim Sistemi GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">Apartman Yönetim Sistemi</h3>
+            <p class="project-card__desc">
+              Daire ve sakin kayıtları, aidat takibi, gelir-gider muhasebesi ve bina duyuru süreçlerini yöneten backend tabanlı yönetim paneli. MySQL veritabanı ile çalışır ve Ubuntu Linux sunucusunda barındırılır.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">C#</span>
+                <span class="md-chip md-chip--pill">MySQL</span>
+                <span class="md-chip md-chip--pill">Ubuntu Linux</span>
+                <span class="md-chip md-chip--pill">Backend</span>
+              </div>
+              <a href="https://github.com/Electusys/apartman-yonetim-paneli" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 6. Personal Finance Tracker -->
+          <article class="surface-card project-card" data-categories="ai-data">
+            <div class="project-card__top">
+              <span class="project-card__category">AI &amp; Data</span>
+              <a href="https://github.com/Electusys/Personal-Finance-Tracker" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="Personal Finance Tracker GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">Personal Finance Tracker</h3>
+            <p class="project-card__desc">
+              Gelir ve gider takibini Streamlit paneli ve Pandas tabloları ile görselleştiren masaüstü ve web destekli finans uygulaması. Entegre Google Gemini yapay zeka asistanı ile harcamaları analiz ederek özet içgörüler sunar.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">Python</span>
+                <span class="md-chip md-chip--pill">Pandas</span>
+                <span class="md-chip md-chip--pill">Streamlit</span>
+                <span class="md-chip md-chip--pill">Gemini AI</span>
+                <span class="md-chip md-chip--pill">Desktop UI</span>
+              </div>
+              <a href="https://github.com/Electusys/Personal-Finance-Tracker" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 7. Python To-Do List (Bug Fix: GUI Desktop App) -->
+          <article class="surface-card project-card" data-categories="desktop-algorithms">
+            <div class="project-card__top">
+              <span class="project-card__category">Desktop &amp; Algorithms</span>
+              <a href="https://github.com/Electusys/python-todo-list" target="_blank" rel="noopener noreferrer" class="icon-btn icon-btn--sm" aria-label="Python To-Do List GitHub deposunu aç">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+            <h3 class="project-card__title">Python To-Do List</h3>
+            <p class="project-card__desc">
+              Grafiksel kullanıcı arayüzüne (GUI) sahip masaüstü görev yönetim uygulaması. Günlük yapılacaklar listesini görsel arayüz üzerinden ekleme, düzenleme, tamamlama ve silme işlevleriyle yönetmeyi sağlar.
+            </p>
+            <div class="project-card__footer">
+              <div class="chip-group">
+                <span class="md-chip md-chip--pill">Python</span>
+                <span class="md-chip md-chip--pill">GUI</span>
+                <span class="md-chip md-chip--pill">Desktop App</span>
+              </div>
+              <a href="https://github.com/Electusys/python-todo-list" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                <span>GitHub Deposu</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+            </div>
+          </article>
         </div>
-
-        <div class="projects-grid">
-
-          <!-- 1. EcoPulse -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <span class="project-category-tag tag-green">Sürdürülebilirlik & Analiz</span>
-              <div class="project-icon-box">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                </svg>
-              </div>
-            </div>
-
-            <div class="project-info">
-              <h3 class="project-title">EcoPulse</h3>
-              <p class="project-desc">
-                Çevresel sürdürülebilirlik verilerini ve enerji tüketimini takip etmek için tasarlanan akıllı izleme ve analiz sistemi. Tüketim dinamiklerini kayıt altına alarak verimlilik analitiği sunar.
-              </p>
-
-              <div class="tech-tags">
-                <span>C#</span>
-                <span>ASP.NET Core</span>
-                <span>SQL</span>
-                <span>Veri Analitiği</span>
-              </div>
-            </div>
-
-            <div class="project-card-footer">
-              <a href="https://github.com/Electusys/EcoPulse" target="_blank" rel="noopener noreferrer" class="btn btn-project">
-                <span>GitHub'da İncele</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                  <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0v-6z"/>
-                </svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 2. Apartman Yönetim Sistemi -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <span class="project-category-tag tag-blue">Yönetim & Otomasyon</span>
-              <div class="project-icon-box">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-                </svg>
-              </div>
-            </div>
-
-            <div class="project-info">
-              <h3 class="project-title">Apartman Yönetim Sistemi</h3>
-              <p class="project-desc">
-                Daire ve sakin kayıtları, aidat takibi, gelir-gider muhasebesi ve bina duyuru süreçlerini otomatikleştiren kapsamlı yönetim paneli backend çözümü. Ubuntu Linux sunucusunda barındırılmaktadır.
-              </p>
-
-              <div class="tech-tags">
-                <span>C#</span>
-                <span>MySQL</span>
-                <span>Ubuntu Linux</span>
-                <span>Backend</span>
-              </div>
-            </div>
-
-            <div class="project-card-footer">
-              <a href="https://github.com/Electusys/apartman-yonetim-paneli" target="_blank" rel="noopener noreferrer" class="btn btn-project">
-                <span>GitHub'da İncele</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                  <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0v-6z"/>
-                </svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 3. Personal Finance Tracker -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <span class="project-category-tag tag-amber">Yapay Zeka & Finans</span>
-              <div class="project-icon-box">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-                </svg>
-              </div>
-            </div>
-
-            <div class="project-info">
-              <h3 class="project-title">Personal Finance Tracker</h3>
-              <p class="project-desc">
-                Gelir ve gider takibini Streamlit paneli ve Pandas tabloları ile görselleştiren modern finans uygulaması. Entegre Google Gemini yapay zeka asistanı ile harcamaları analiz ederek kişisel finansal içgörüler sunar.
-              </p>
-
-              <div class="tech-tags">
-                <span>Python</span>
-                <span>Pandas</span>
-                <span>Streamlit</span>
-                <span>Gemini AI</span>
-                <span>Desktop UI</span>
-              </div>
-            </div>
-
-            <div class="project-card-footer">
-              <a href="https://github.com/Electusys/Personal-Finance-Tracker" target="_blank" rel="noopener noreferrer" class="btn btn-project">
-                <span>GitHub'da İncele</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                  <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0v-6z"/>
-                </svg>
-              </a>
-            </div>
-          </article>
-
-          <!-- 4. Python To-Do List -->
-          <article class="project-card">
-            <div class="project-card-header">
-              <span class="project-category-tag tag-purple">Verimlilik & CLI</span>
-              <div class="project-icon-box">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4" />
-                </svg>
-              </div>
-            </div>
-
-            <div class="project-info">
-              <h3 class="project-title">Python To-Do List</h3>
-              <p class="project-desc">
-                Günlük görev ve yapılacaklar listesini komut satırı üzerinden yönetmeyi sağlayan pratik konsol aracı. Görev ekleme, listeleme, tamamlama ve silme işlevlerini barındırır.
-              </p>
-
-              <div class="tech-tags">
-                <span>Python</span>
-                <span>CLI</span>
-                <span>Görev Yönetimi</span>
-              </div>
-            </div>
-
-            <div class="project-card-footer">
-              <a href="https://github.com/Electusys/python-todo-list" target="_blank" rel="noopener noreferrer" class="btn btn-project">
-                <span>GitHub'da İncele</span>
-                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
-                  <path fill-rule="evenodd" d="M14 2.5a.5.5 0 0 0-.5-.5h-6a.5.5 0 0 0 0 1h4.793L2.146 13.146a.5.5 0 0 0 .708.708L13 3.707V8.5a.5.5 0 0 0 1 0v-6z"/>
-                </svg>
-              </a>
-            </div>
-          </article>
-
-        </div>
-
       </div>
     </section>
 
-    <!-- İLETİŞİM ALANI -->
-    <section class="section contact-section" id="contact">
+    <!-- 4. Eğitim, Sertifikalar & Deneyim -->
+    <section class="section" id="experience">
       <div class="container">
-        <div class="contact-card">
-          <div class="contact-content">
-            <span class="section-tag">BİRLİKTE ÇALIŞALIM</span>
-            <h2 class="contact-title">Yeni bir projeyi hayata geçirmeye hazır mısınız?</h2>
-            <p class="contact-desc">
-              Projeleriniz, staj/iş imkanları veya yazılım mimarileri üzerine sohbet etmek için bana her zaman e-posta veya sosyal medya üzerinden ulaşabilirsiniz.
-            </p>
-            <div class="contact-buttons">
-              <a href="mailto:mercanyigit4@gmail.com" class="btn btn-primary btn-lg">
-                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16">
-                  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V4zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105V5.383zm-.034 6.876-5.64-3.383L8 9.03l-1.326-.795-5.64 3.383A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741zM1 11.105l4.708-2.897L1 5.383v5.722z"/>
-                </svg>
-                <span>mercanyigit4@gmail.com</span>
-              </a>
-              <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
-                <span>LinkedIn'de Bağlantı Kur</span>
-              </a>
+        <header class="section__header">
+          <p class="section__eyebrow">GEÇMİŞ &amp; BAŞARILAR</p>
+          <h2 class="section__title">Eğitim, Deneyim &amp; Sertifikalar</h2>
+          <p class="section__desc">
+            Akademik eğitimim, kamu kurumu IT staj deneyimim, hackathon derecem ve teknik sertifikasyonlarım.
+          </p>
+        </header>
+
+        <div class="timeline-grid">
+          <article class="surface-card timeline-card">
+            <div class="timeline-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+              </svg>
             </div>
-          </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__type">Eğitim</span>
+              <h3 class="timeline-card__title">Manisa Celal Bayar Üniversitesi</h3>
+              <p class="timeline-card__subtitle">Bilgisayar Programcılığı (Computer Programming)</p>
+              <p class="timeline-card__desc">
+                Algoritmalar, veri yapıları, nesne yönelimli programlama ve ilişkisel veritabanı yönetim sistemleri üzerine akademik eğitim.
+              </p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-card">
+            <div class="timeline-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__type">Deneyim</span>
+              <h3 class="timeline-card__title">Yalova Tarım ve Orman İl Müdürlüğü</h3>
+              <p class="timeline-card__subtitle">IT Stajyeri</p>
+              <p class="timeline-card__desc">
+                Kurumsal bilgi işlem altyapısı, yerel ağ desteği, donanım-yazılım bakımı ve teknik destek operasyonlarında aktif staj deneyimi.
+              </p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-card">
+            <div class="timeline-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                <path d="M4 22h16"></path>
+                <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+              </svg>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__type">Hackathon</span>
+              <h3 class="timeline-card__title">COP31 Hackathon</h3>
+              <p class="timeline-card__subtitle">Derece Başarısı</p>
+              <p class="timeline-card__desc">
+                Sürdürülebilirlik ve iklim odaklı yazılım geliştirme maratonunda geliştirilen çözüm ile elde edilen yarışma derecesi.
+              </p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-card">
+            <div class="timeline-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="6"></circle>
+                <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+              </svg>
+            </div>
+            <div class="timeline-card__body">
+              <span class="timeline-card__type">Sertifikalar</span>
+              <h3 class="timeline-card__title">BTK Akademi &amp; Coderspace</h3>
+              <p class="timeline-card__subtitle">Teknik Eğitim &amp; Yetkinlik Sertifikaları</p>
+              <p class="timeline-card__desc">
+                Backend geliştirme, veritabanı yönetimi, C#, Python ve ağ teknolojileri alanlarında tamamlanan kapsamlı sertifika programları.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ALT BİLGİ / FOOTER -->
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>&copy; 2026 Yiğit Ali Mercan. Tüm hakları saklıdır.</p>
-      <div class="footer-links">
-        <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <span class="sep">•</span>
-        <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-        <span class="sep">•</span>
-        <a href="mailto:mercanyigit4@gmail.com">E-posta</a>
+  <!-- 5. Footer -->
+  <footer class="footer" id="contact">
+    <div class="container footer__inner">
+      <div class="footer__info">
+        <p class="footer__brand">Yiğit Ali Mercan</p>
+        <p class="footer__copy">&copy; 2026 Yiğit Ali Mercan. Material Design 3 ilkeleriyle geliştirildi.</p>
+      </div>
+      <div class="footer__links">
+        <a href="mailto:mercanyigit4@gmail.com" class="footer__link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+          <span>mercanyigit4@gmail.com</span>
+        </a>
+        <a href="https://github.com/Electusys" target="_blank" rel="noopener noreferrer" class="footer__link">GitHub</a>
+        <a href="https://www.linkedin.com/in/yi%C4%9Fit-ali-mercan-4149572a1/" target="_blank" rel="noopener noreferrer" class="footer__link">LinkedIn</a>
       </div>
     </div>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>
